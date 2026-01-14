@@ -1,0 +1,4 @@
+{
+  "name": "School Management System",
+  "description": "A comprehensive student management dashboard for Classes 6-10. Features a SQLite-style local storage database for full CRUD operations on student records."
+}
